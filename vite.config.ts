@@ -6,8 +6,13 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    plugins: [
-      react(),
+    plugins: [react()],
+
+    server: {
+      allowedHosts: ['goat-surfers-1.onrender.com'],
+    },
+  }
+}),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
